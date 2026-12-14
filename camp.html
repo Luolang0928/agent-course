@@ -45,20 +45,20 @@
 
   /* SECTION TITLE */
   .sec{margin-top:58px}
-  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap}
   .sec-title .num{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--gold-soft);color:var(--gold-deep);font-weight:800;font-size:15px;flex-shrink:0}
   .sec-title h2{font-size:22px;font-weight:800;color:var(--fg)}
   .sec-title .sub{font-size:13px;color:var(--fg-mute);margin-left:auto}
   .lead{font-size:14.5px;color:var(--fg-soft);margin:-8px 0 22px;max-width:860px}
 
   /* OVERVIEW GRID */
-  .ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
   .ov .c{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
   .ov .c h4{font-size:13px;color:var(--gold-deep);font-weight:800;letter-spacing:.08em;margin-bottom:8px}
   .ov .c p{font-size:13.5px;color:var(--fg-soft)}
 
   /* BOARD NAV (三大板块) */
-  .boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
   .board{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.2s}
   .board:hover{border-color:var(--gold);box-shadow:var(--shadow);transform:translateY(-2px)}
   .board .pn{font-size:12px;font-weight:800;color:var(--gold-deep);letter-spacing:.12em}
@@ -84,7 +84,7 @@
   .note{font-size:12px;color:var(--fg-mute);margin-top:8px;font-style:italic}
 
   /* FRAMEWORK MODULES */
-  .fw{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+  .fw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:16px}
   .fw .m{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:16px 18px}
   .fw .m .hd{display:flex;align-items:center;gap:10px;margin-bottom:6px}
   .fw .m .mn{font-size:13px;font-weight:800;color:var(--gold-deep);background:var(--gold-soft);border-radius:6px;padding:2px 9px;flex-shrink:0}
@@ -98,7 +98,7 @@
   .chapters .cp b{color:var(--gold-deep);display:block;font-size:12px;margin-bottom:2px}
 
   /* PROJECTS */
-  .proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+  .proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:18px}
   .pc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
   .pc .pn{font-size:12px;font-weight:800;color:var(--gold-deep);letter-spacing:.1em}
   .pc h3{font-size:19px;color:var(--fg);margin:6px 0 4px}
